@@ -1,0 +1,5 @@
+1:"$Sreact.fragment"
+2:I[20166,["/propozice-kromeriz-ubytovani-next/_next/static/chunks/0s1~ap1mlze~d.js"],"ViewportBoundary"]
+3:I[20166,["/propozice-kromeriz-ubytovani-next/_next/static/chunks/0s1~ap1mlze~d.js"],"MetadataBoundary"]
+4:"$Sreact.suspense"
+0:{"rsc":["$","$1","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$L2",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L3",null,{"children":["$","$4",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Ubytování Kroměříž — Penzion Karolínka, Apartmány Anton, Ubytovna Smetánka"}],["$","meta","1",{"name":"description","content":"Vřelé ubytování v srdci Kroměříže, kousek od UNESCO Arcibiskupského zámku a Květné i Podzámecké zahrady. Tři objekty — Penzion Karolínka, Apartmány Anton a Ubytovna Smetánka — apartmány i pokoje s vlastní kuchyní pro páry, rodiny i větší skupiny. Online rezervace."}]]}]}]}],null]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"8eo0NFcbGkKJ3rnrsI-gU"}
